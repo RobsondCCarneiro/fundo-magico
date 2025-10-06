@@ -7,12 +7,11 @@ body {
     padding: 32px 24px;
 }
 
-.header {
-    margin-bottom: 48px;
-    z-index: 99;
+.header { 
+    margin: 40px auto;
+    z-index: 999;
     position: relative;
     max-width: 700px;
-    margin: 30px auto;
 }
 
 .header h1 {
@@ -47,15 +46,15 @@ body {
 }
 
 .form-group textarea {
-    background-color: rgba(255, 255, 255, 0.05);
-    color: #ffffff;
-    width: 100%;
-    min-height: 120px;
-    padding: 16px;
-    border: 1px solid #474646;
-    border-radius: 8px;
-    font-size: 16px;
-    margin-bottom: 20px;
+   background-color: rgba(255, 255, 255, 0.05);
+   color: #ffffff;
+   width: 100%;
+   min-height: 120px;
+   padding: 16px;
+   border: 1px solid #474646;
+   border-radius: 8px;
+   font-size: 16px;
+   margin-bottom: 20px;
 }
 
 .form-group textarea:focus {
@@ -111,6 +110,6 @@ body {
     border-radius: 8px;
     padding: 16px;
     font-size: 14px;
-    white-space: 14px;
+    white-space: pre-wrap;
     word-wrap: break-word;
 }
